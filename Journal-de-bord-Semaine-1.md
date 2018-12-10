@@ -4,6 +4,7 @@
 - installation dans les locaux , présentations , discussions logistiques et techniques , convention
 - pas réussi à bien faire fonctionner vue-leaflet, contrairement à react-leaflet (en dur) qui semble marcher
 - choix effectué (sauf si problème ultérieur) : React / Laravel , pour l'app & l'interface admin
+- récupérer les coordonnées onclick (pour la future interface admin)
 
 ### Prévu
 - creuser un peu react-leaflet pour voir si tout sera possible
