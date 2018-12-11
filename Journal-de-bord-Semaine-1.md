@@ -15,9 +15,15 @@
 
 ## Mardi
 ### Produit
-- mise en place d'une mini DB de tes avec Laravel pour placer des poi (model controller migration seed factory)
+- mise en place d'une mini DB de test avec Laravel pour placer des poi (model controller migration seed factory)
 - utilisation du middleware laravel-cors pour résoudre les soucis de cross origin
+- création du component modal , et son affichage onclick sur chaque marqueur
 
 ### Prévu
+- géolocalisation d'user sur la map , avec marqueur et cercle 
+- discuter avec Laurent des technos et autres (voir notes diverses)
+- ralentir un peu le code
+- réfléchir aux maquettes , database , fonctionnalités tout le tintouin en attendant jeudi
 
 ### Problème
+- rien
