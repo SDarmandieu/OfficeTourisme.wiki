@@ -8,3 +8,4 @@
 - donner la convention à Laurent
 - parler à Laurent du offline first
 - parler à Laurent des notifications d'app
+- parler à Laurent de l'affichage de la position user sur la carte
