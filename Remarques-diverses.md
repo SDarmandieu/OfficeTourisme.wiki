@@ -9,3 +9,4 @@
 - parler à Laurent du offline first
 - parler à Laurent des notifications d'app
 - parler à Laurent de l'affichage de la position user sur la carte
+- est-il possible de définir dynamiquement son ip dans les fetchs de react
