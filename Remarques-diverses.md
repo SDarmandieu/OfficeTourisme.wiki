@@ -1,5 +1,8 @@
 # Techniques
 - workbox ?
+- ne pas oublier d'utiliser le middleware [laravel cors](https://github.com/barryvdh/laravel-cors)
+- ne pas oublier de lancer laravel en spécifiant mon ip (php artisan serve --host=192.168.X.XXX --port=8000)
+
 
 # Orga & autres
 - donner la convention à Laurent
