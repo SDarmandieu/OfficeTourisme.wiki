@@ -15,6 +15,8 @@
 
 ## Mardi
 ### Produit
+- mise en place d'une mini DB de tes avec Laravel pour placer des poi (model controller migration seed factory)
+- utilisation du middleware laravel-cors pour résoudre les soucis de cross origin
 
 ### Prévu
 
