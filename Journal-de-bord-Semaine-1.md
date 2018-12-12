@@ -34,6 +34,7 @@
 - placer un marqueur pour l'emplacement d' user
 - mise à jour toutes les X secondes du marqueur de l'user
 - fix des modals 
+- cloner en local la DB du projet pédago
 
 ### Prévu
 - se documenter (turtleDB) pour le offline first
