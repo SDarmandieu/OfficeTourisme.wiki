@@ -3,6 +3,9 @@
 ## KanBan
 [To do or not to do](https://github.com/SDarmandieu/OfficeTourisme/projects/1)
 
+## Modélisation / Maquettes / Conception
+- [Détails DB Projet pédago](https://github.com/SDarmandieu/OfficeTourisme/wiki/D%C3%A9tails-nature-des-tables-de-la-DB-du-projet-p%C3%A9dago)
+
 ## Journal de bord
 [Semaine 1](https://github.com/SDarmandieu/OfficeTourisme/wiki/Journal-de-bord-Semaine-1)
 
