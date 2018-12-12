@@ -31,7 +31,14 @@
 ## Mercredi
 ### Produit
 - test d'envoi de données de formulaire à l'API , et simple log de ce que le back renvoie
+- placer un marqueur pour l'emplacement d' user
+- mise à jour toutes les X secondes du marqueur de l'user
+- fix des modals 
 
 ### Prévu
+- se documenter (turtleDB) pour le offline first
+- autre documentation
+- regarder un peu le css de leaflet ?
 
 ### Problème
+- cool
