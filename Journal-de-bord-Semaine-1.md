@@ -27,3 +27,11 @@
 
 ### Problème
 - rien
+
+## Mercredi
+### Produit
+- test d'envoi de données de formulaire à l'API , et simple log de ce que le back renvoie
+
+### Prévu
+
+### Problème
