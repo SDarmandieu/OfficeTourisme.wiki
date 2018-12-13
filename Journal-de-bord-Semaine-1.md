@@ -43,3 +43,11 @@
 
 ### Problème
 - cool
+
+## Jeudi
+### Produit
+- doc sur IndexedDB et Dexie.js (son wrapper) et tests dans react (à la place de l'api laravel)
+
+### Prévu
+
+### Problème
