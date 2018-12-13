@@ -1,12 +1,8 @@
 # Techniques
-- workbox ?
-- ne pas oublier d'utiliser le middleware [laravel cors](https://github.com/barryvdh/laravel-cors)
-- ne pas oublier de lancer laravel en spécifiant mon ip (php artisan serve --host=192.168.X.XXX --port=8000)
+- mongodb mongoose en back , si online react fetch cette DB et crée une db avec dexie
+- gestion de l'xp uniquement sur dexie (indexedDB)
 
 
 # Orga & autres
-- donner la convention à Laurent
-- parler à Laurent du offline first
-- parler à Laurent des notifications d'app
-- parler à Laurent de l'affichage de la position user sur la carte
-- est-il possible de définir dynamiquement son ip dans les fetchs de react
+- parler à Laurent des notifications d'app ?? à voir plus tard avec l'office de tourisme
+- voir avec Laurent si c'est viable le mongodb/dexie
