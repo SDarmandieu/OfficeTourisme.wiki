@@ -46,7 +46,18 @@
 
 ## Jeudi
 ### Produit
-- doc sur IndexedDB et Dexie.js (son wrapper) et tests dans react (à la place de l'api laravel)
+- doc sur IndexedDB et Dexie.js (un wrapper) et tests dans react (à la place de l'api laravel)
+- circle autour de l'user 
+
+### Prévu
+- voir si un back mongodb , du offline dexie (mongoify ?) peut faire l'affaire
+- si oui, s'approprier dexie , voir comment le sync marche entre client et serveur , lire de la doc mongodb
+
+### Problème
+- le retour de mongodb
+
+## Vendredi
+### Produit
 
 ### Prévu
 
