@@ -58,7 +58,16 @@
 
 ## Vendredi
 ### Produit
+- pas de mongoDB !! le roi est mort ! vive le roi !
+- stack technique : 
+  - API Laravel (DB sql)  modifiable par l'interface Admin faite en React
+  - Appli en React qui fetch deux indexedDB (Dexie.js) . La principale se sync avec l'API , l'autre reste locale
+- script pour créer l'indexedDB à partir de l'API
 
 ### Prévu
+- regarder la mise en cache de fichiers , la pwa 
+- faire le point avec l'OT sur les choses produites , et demander des précisions sur le design , le contenu
+- regarder la doc Dexie pour effectuer des requêtes
+- regarder comment faire des tests sur React , Laravel
 
 ### Problème
