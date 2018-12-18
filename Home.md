@@ -7,8 +7,8 @@
 [Détails DB Projet pédago](https://github.com/SDarmandieu/OfficeTourisme/wiki/D%C3%A9tails-nature-des-tables-de-la-DB-du-projet-p%C3%A9dago)
 
 ## Journal de bord
-[Semaine 1](https://github.com/SDarmandieu/OfficeTourisme/wiki/Journal-de-bord-Semaine-1)
-[Semaine 2](https://github.com/SDarmandieu/OfficeTourisme/wiki/Journal-de-bord-Semaine-2)
+- [Semaine 1](https://github.com/SDarmandieu/OfficeTourisme/wiki/Journal-de-bord-Semaine-1)
+- [Semaine 2](https://github.com/SDarmandieu/OfficeTourisme/wiki/Journal-de-bord-Semaine-2)
 
 ## Miscellaneous
 [Notes diverses](https://github.com/SDarmandieu/OfficeTourisme/wiki/Remarques-diverses)
