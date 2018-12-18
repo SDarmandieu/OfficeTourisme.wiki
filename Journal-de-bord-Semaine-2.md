@@ -7,15 +7,28 @@
 - début de la db laravel (migration , model , association)
 
 ### Prévu
+- finir la db sous Laravel
+- maquettes de l'interface admin
+- use cases interface admin 
 
 ### Problème
 
 ## Mardi
 ### Produit
+- fin des migration / model de Laravel
+- premières esquisses de l'interface admin
+- use cases de l'interface admin (la partie 'jeux' à compléter)
+- afficher maquettes / db au mur
 
 ### Prévu
+- améliorer le cahier des charges
+- améliorer les maquettes , en voyant avec l'OT
+- compléter les use cases de l'interface admin
+- use cases complet de l'appli
+- début des maquettes de l'appli
 
 ### Problème
+- l'interface admin devient assez complexe . peut-être à faire avec blade plutôt que React
 
 ## Mercredi
 ### Produit
