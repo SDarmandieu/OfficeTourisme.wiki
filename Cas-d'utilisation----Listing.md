@@ -16,4 +16,6 @@
     - cliquer sur le bouton "voir" pour visualiser en grand une image donnée
     - cliquer sur le bouton "modifier" pour changer une image , ou son type d'image (icone , logo , réponse , question...)
 - cliquer sur le "+" pour ajouter une commune (nom , lat , lon)
+- cliquer sur le bouton "supprimer" pour supprimer une commune donnée
+- cliquer sur le bouton "modifier" pour modifier une commune donnée (lat , lon et/ou nom)
 
