@@ -32,10 +32,16 @@
 
 ## Mercredi
 ### Produit
+- entretien avec Susy pour lui présenter le zoning papier de l'interface admin
+- maquette de l'interface admin sur marvel app
 
 ### Prévu
+- améliorer les maquettes (input search ? pour trier ?)
+- améliorer les use cases
+- améliorer le cahier des charges
 
 ### Problème
+- la musique de merde la fête foraine de noël qui commence à 16h
 
 ## Jeudi
 ### Produit
