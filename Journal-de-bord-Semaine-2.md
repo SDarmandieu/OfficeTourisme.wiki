@@ -45,6 +45,8 @@
 
 ## Jeudi
 ### Produit
+- continuer les maquettes admin sur marvelapp
+- réflexion sur le DB à modifier (relation city / point et city / image à ajouter , et image / game à  supprimer ?)
 
 ### Prévu
 
