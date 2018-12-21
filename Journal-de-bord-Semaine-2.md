@@ -61,6 +61,7 @@
 - écriture propre des routes laravel avec put post get delete
 ### Prévu
 - c'est Noël
+- regarder Laravel Dusk 
 
 ### Problème
 - bientôt 30 ans
