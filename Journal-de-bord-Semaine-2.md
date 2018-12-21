@@ -46,15 +46,21 @@
 ## Jeudi
 ### Produit
 - continuer les maquettes admin sur marvelapp
-- réflexion sur le DB à modifier (relation city / point et city / image à ajouter , et image / game à  supprimer ?)
+- réflexion sur la DB à modifier (relation city / point et city / image à ajouter , et image / game à  supprimer ?)
 
 ### Prévu
+- test laravel
+- continuer le routing de base sur city
 
 ### Problème
+- dur de se concentrer parfois
 
 ## Vendredi
 ### Produit
-
+- écriture de tests sur les routes , et donc sur des manip DB (city)
+- écriture propre des routes laravel avec put post get delete
 ### Prévu
+- c'est Noël
 
 ### Problème
+- bientôt 30 ans
