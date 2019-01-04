@@ -14,10 +14,14 @@
 
 ## Jeudi
 ### Produit
+- début de doc react router (pour l'appli uniquement car...)
+- problème résolu pour leaflet avec blade
 
 ### Prévu
+- continuer la partie admin et écrire des tests
 
 ### Problème
+- la partie admin c'est beaucoup de boulot
 
 ## Vendredi
 ### Produit
