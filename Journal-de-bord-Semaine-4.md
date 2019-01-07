@@ -4,6 +4,7 @@
 - tout le crud des points (controller , templates , routes)
 - routes du crud image
 ### Prévu
+- écrire les migrations des pivots
 - crud image
 - revoir le code , le commenter , alt / title...
 - écrire les tests du crud de point
