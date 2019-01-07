@@ -25,7 +25,10 @@
 
 ## Vendredi
 ### Produit
+- page d'accueil des villes
+- pages de modification et création de villes 
 
 ### Prévu
+- continuer les pages suivantes
 
 ### Problème
