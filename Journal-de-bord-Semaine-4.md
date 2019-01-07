@@ -2,8 +2,11 @@
 ## Lundi
 ### Produit
 - tout le crud des points (controller , templates , routes)
+- routes du crud image
 ### Prévu
-
+- crud image
+- revoir le code , le commenter , alt / title...
+- écrire les tests du crud de point
 ### Problème
 
 ## Mardi
