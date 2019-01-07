@@ -1,7 +1,7 @@
 # Semaine 4
 ## Lundi
 ### Produit
-
+- tout le crud des points (controller , templates , routes)
 ### Prévu
 
 ### Problème
