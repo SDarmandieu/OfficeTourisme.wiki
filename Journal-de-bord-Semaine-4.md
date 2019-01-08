@@ -12,6 +12,8 @@
 
 ## Mardi
 ### Produit
+- tests du crud point
+- affichage / update des marqueurs pendant la création/update de ville/point
 
 ### Prévu
 
