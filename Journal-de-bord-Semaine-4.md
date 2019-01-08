@@ -14,10 +14,14 @@
 ### Produit
 - tests du crud point
 - affichage / update des marqueurs pendant la création/update de ville/point
-
+- crud des images bien entamé (view, controller)
 ### Prévu
-
+- créer modal de show d'une image
+- apparence des cartes des images
+- sync des input select dans le edit image
+- stockage des images sur le serveur
 ### Problème
+- nope
 
 ## Mercredi
 ### Produit
