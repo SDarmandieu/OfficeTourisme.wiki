@@ -25,6 +25,10 @@
 
 ## Mercredi
 ### Produit
+- gestion du stockage des images sur le serveur
+- amélioration de l'affichage des images
+- modal de show d'une image
+- amélioration de l'ux pour les images
 
 ### Prévu
 
