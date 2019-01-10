@@ -39,7 +39,10 @@
 
 ## Jeudi
 ### Produit
-
+- correction de quelques champs dans la DB
+- ajouts de foreign keys pour du delete cascade
+- disable quelques boutons de suppression
+- image picker dans le create/edit de game
 ### Prévu
 
 ### Problème
