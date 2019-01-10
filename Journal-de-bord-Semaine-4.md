@@ -29,10 +29,13 @@
 - amélioration de l'affichage des images
 - modal de show d'une image
 - amélioration de l'ux pour les images
+- début du crud game
 
 ### Prévu
+- crud game (question/réponse/point ...)
 
 ### Problème
+- peut-être mauvaise façon de passer les param de crud
 
 ## Jeudi
 ### Produit
