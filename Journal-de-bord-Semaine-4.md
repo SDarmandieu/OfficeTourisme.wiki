@@ -43,8 +43,9 @@
 - ajouts de foreign keys pour du delete cascade
 - disable quelques boutons de suppression
 - image picker dans le create/edit de game
+- début de l'association de point / jeu
 ### Prévu
-
+- continuer le crud game (point/question/answer)
 ### Problème
 
 ## Vendredi
