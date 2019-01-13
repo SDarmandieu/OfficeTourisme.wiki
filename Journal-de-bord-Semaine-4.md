@@ -50,7 +50,19 @@
 
 ## Vendredi
 ### Produit
+- route/controller gamepoint (pour pivot)
+- template pour l'ajout d'un point à un jeu (sur la map, bleu/rouge , liste à gauche)
+- fade out success message
+- fix de la DB : relation question/game
+- crud question
 
 ### Prévu
+- association image/question à revoir => many to one ?
+- crud anwser
+- page d'accueil
+- système de navigation optimisé
+- modification de mot de passe par compte (petit espace mon compte)
+- tests unitaires de tous les crud 
 
 ### Problème
+- une semaine de plus que rrévu probablement sur l'interface admin
