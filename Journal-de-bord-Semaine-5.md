@@ -12,6 +12,10 @@
 
 ## Mardi
 ### Produit
+- amélioration du delete storage
+- foreign keys pour le delete cascade
+- fix des tests avec le boulot d'hier
+- seed et factory (city / image / point / game)
 
 ### Prévu
 
