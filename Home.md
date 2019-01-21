@@ -15,6 +15,7 @@
 - [Semaine 3](https://github.com/SDarmandieu/OfficeTourisme/wiki/Journal-de-bord-Semaine-3)
 - [Semaine 4](https://github.com/SDarmandieu/OfficeTourisme/wiki/Journal-de-bord-Semaine-4)
 - [Semaine 5](https://github.com/SDarmandieu/OfficeTourisme/wiki/Journal-de-bord-Semaine-5)
+- [Semaine 6](https://github.com/SDarmandieu/OfficeTourisme/wiki/Journal-de-bord-Semaine-6)
 ## Miscellaneous
 - [Notes diverses](https://github.com/SDarmandieu/OfficeTourisme/wiki/Remarques-diverses)
 - [Premier entretien/Question Susy](https://github.com/SDarmandieu/OfficeTourisme/wiki/Premier-entretien---Questions)
