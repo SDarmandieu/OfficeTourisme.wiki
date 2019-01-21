@@ -29,4 +29,20 @@
   - modifier le nom de la ville dans le formulaire et/ou modifier LAT/LON soit en écrivant soit en cliquant sur la carte
 - utiliser le fil d'ariane pour revenir aux étapes antérieures de ma navigation
 
+A COMPLETER ET FAIRE UN DIAGRAMME PROPRE
+
 # Appli
+- si c'est une première utilisation de l'appli , page d'accueil avec choix de pseudo
+- sinon page d'accueil avec la liste des villes possédant au moins un jeu
+- je peux cliquer sur une ville , et voir la liste de ses jeux
+  - cliquer sur un jeu pour le commencer , en accédant sa carte
+  - naviguer sur la carte de façon classique et visualiser les points du jeu
+  - cliquer sur un point pour voir sa description , avec indication si je suis trop loin ou non pour répondre à sa question
+  - lire une question (et les médias associés) et y répondre si je suis suffisamment proche du point , même je me suis déjà trompé à cette question
+  - voir un message de félicitations après avoir terminé le jeu
+- accèder à mon compte
+  - changer mon pseudo
+  - voir mon expérience
+  - voir tous mes jeux commencés et terminés , classés par ville
+- accèder à une page de contact des offices
+(- noter un jeu , signaler des bugs)
