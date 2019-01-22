@@ -6,6 +6,7 @@
 - use case (listing) de l'appli
 - mise sur gearhost de la DB sql , pour éviter les soucis d'IP (à voir , car c'est lent)
 - peut-être revoir la table city pour y joindre les coordonnées des offices ?
+- des tests React
 
 ### Prévu
 - continuer / améliorer les maquettes , en les présentant à Susy
@@ -14,6 +15,9 @@
 
 ## Mardi
 ### Produit
+- présentation rapide du zoning à Susy
+- wireframe MarvelApp
+- modélisation DB (pour dexie)
 
 ### Prévu
 
