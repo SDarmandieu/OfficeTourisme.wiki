@@ -17,11 +17,14 @@
 ### Produit
 - présentation rapide du zoning à Susy
 - wireframe MarvelApp
-- modélisation DB (pour dexie)
+- doc dexie/nosql
 
 ### Prévu
+- encore dexie nosql
+- réfléchir aux indexedDB (2 ?)
 
 ### Problème
+- nosql pénible
 
 ## Mercredi
 ### Produit
