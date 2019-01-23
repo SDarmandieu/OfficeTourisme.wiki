@@ -28,8 +28,14 @@
 
 ## Mercredi
 ### Produit
+- doc et test sur les resources Api Laravel
+- création de resource pour chaque model sauf File
+- route api envoyant toutes ces resources
+- script Dexie pour créer la db nosql , et test d'ajout de user à la main
 
 ### Prévu
+- intégrer File dans tout ça (resource + adapter les autres resources + route)
+- commencer React !!
 
 ### Problème
 
