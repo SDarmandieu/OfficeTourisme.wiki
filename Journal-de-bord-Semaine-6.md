@@ -41,10 +41,15 @@
 
 ## Jeudi
 ### Produit
+- navbar + router
+- script check user , add user , populate
+- début de page d'accueil
 
 ### Prévu
+- continuer react
 
 ### Problème
+- c'est dur
 
 ## Vendredi
 ### Produit
