@@ -53,7 +53,12 @@
 
 ## Vendredi
 ### Produit
+- env variable pour l'ip en dev
+- masquer navbar selon l'url
+- changement de resources en array pour rendre la data plus pertinente
+- test de map , des routes associées
 
 ### Prévu
+- continuer react
 
 ### Problème
