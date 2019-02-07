@@ -1,14 +1,15 @@
 # Laravel
+Interface admin sur port 8000 (+api)
 ```
 php artisan serve --host=192........ --port=8000
 ```
 
 # React
-Dev : 
+Appli (full dev) sur port 3000: 
 ```
 npm start
 ```
-Build : 
+Appli (build) sur port 5000: 
 ```
 npm run build
 serve -s build
