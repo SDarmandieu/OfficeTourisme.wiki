@@ -4,7 +4,8 @@ php artisan serve --host=192........ --port=8000
 ```
 
 # React
-Dev : ```
+Dev : 
+```
 npm start
 ```
 Build : ```
