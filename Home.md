@@ -4,10 +4,12 @@
 - [To do or not to do](https://github.com/SDarmandieu/OfficeTourisme/projects/1)
 
 ## Modélisation / Maquettes / Conception
-- [Détails DB Projet pédago](https://github.com/SDarmandieu/OfficeTourisme/wiki/D%C3%A9tails-nature-des-tables-de-la-DB-du-projet-p%C3%A9dago)
 - [Cas d'utilisation Listing](https://github.com/SDarmandieu/OfficeTourisme/wiki/Cas-d'utilisation----Listing)
-- [Modélisation DB Sql](http://image.noelshack.com/fichiers/2018/51/2/1545141720-office-de-tourisme.png)
-- [Maquettes MarvelApp](https://marvelapp.com/project/3645135/)
+- [Modélisation DB Sql](https://www.lucidchart.com/documents/edit/20270419-f866-463c-b522-b072d60f2114/0)
+- [Modélisation Dexie NoSql](https://www.lucidchart.com/documents/edit/8c21f745-a6e2-4798-9e20-2dfbfa4bdc9a/0)
+
+- [Maquettes Interface Admin](https://marvelapp.com/project/3645135/)
+- [Maquettes Appli](https://marvelapp.com/project/3707688/)
 
 ## Journal de bord
 - [Semaine 1](https://github.com/SDarmandieu/OfficeTourisme/wiki/Journal-de-bord-Semaine-1)
