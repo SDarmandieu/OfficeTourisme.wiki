@@ -43,14 +43,22 @@
 
 ## Jeudi
 ### Produit
+- setup de pwa et test de mise en cache
+- découverte de soucis 
 
 ### Prévu
+- continuer le full offline
 
 ### Problème
+- mettre en cache des images non visionnées via le service worker
+- afficher la map en full offline
 
 ## Vendredi
 ### Produit
+- des tests pour mettre en cache les images
 
 ### Prévu
+- continuer
 
 ### Problème
+- le full offline 
