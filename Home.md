@@ -21,6 +21,7 @@
 - [Semaine 7](https://github.com/SDarmandieu/OfficeTourisme/wiki/Journal-de-bord-Semaine-7)
 - [Semaine 8](https://github.com/SDarmandieu/OfficeTourisme/wiki/Journal-de-bord-Semaine-8)
 - [Semaine 9](https://github.com/SDarmandieu/OfficeTourisme/wiki/Journal-de-bord-Semaine-9)
+- [Semaine finale](https://github.com/SDarmandieu/OfficeTourisme/wiki/Journal-de-bord-Semaine-de-fin-de-stage-(10))
 
 
 ## Miscellaneous
