@@ -14,8 +14,12 @@
 ### Produit
 - tests du crud de game
 - test du crud de file
+- test du crud game_point
 
 ### Prévu
+- test de question / answer
+- voir la sécurisation des form de destroy de l'interface admin
+- affichage fichier dans l'appli
 
 ### Problème
 
