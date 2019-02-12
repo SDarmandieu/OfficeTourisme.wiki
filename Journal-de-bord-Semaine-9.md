@@ -6,11 +6,14 @@
 - fix de toutes les annotations dans les controllers laravel 
 
 ### Prévu
+- phpunit
 
 ### Problème
 
 ## Mardi
 ### Produit
+- tests du crud de game
+- test du crud de file
 
 ### Prévu
 
