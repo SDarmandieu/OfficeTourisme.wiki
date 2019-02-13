@@ -29,6 +29,7 @@
 - test du crud answer
 - fix et amélioration des crud city/point
 - contenu des help messages de l'interface admin
+- les 2 diagrammes user story propres
 
 ### Prévu
 
