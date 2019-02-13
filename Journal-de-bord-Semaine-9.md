@@ -25,6 +25,10 @@
 
 ## Mercredi
 ### Produit
+- test du crud question
+- test du crud answer
+- fix et amélioration des crud city/point
+- contenu des help messages de l'interface admin
 
 ### Prévu
 
