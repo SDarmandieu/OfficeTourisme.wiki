@@ -4,7 +4,6 @@
 - [To do or not to do](https://github.com/SDarmandieu/OfficeTourisme/projects/1)
 
 ## Modélisation / Maquettes / Conception
-- [Cas d'utilisation Listing](https://github.com/SDarmandieu/OfficeTourisme/wiki/Cas-d'utilisation----Listing)
 - [Modélisation DB Sql](https://www.lucidchart.com/documents/edit/20270419-f866-463c-b522-b072d60f2114/0)
 - [Modélisation Dexie NoSql](https://www.lucidchart.com/documents/edit/8c21f745-a6e2-4798-9e20-2dfbfa4bdc9a/0)
 
