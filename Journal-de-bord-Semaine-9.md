@@ -30,8 +30,10 @@
 - fix et amélioration des crud city/point
 - contenu des help messages de l'interface admin
 - les 2 diagrammes user story propres
+- fix de navbar de l'appli (conditional) , avec début d'autorization
 
 ### Prévu
+- continuer la navbar et résoudre le bug du jeu 1 (refresh db ?)
 
 ### Problème
 
