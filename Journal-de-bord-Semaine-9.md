@@ -43,10 +43,16 @@
 - ajout du champ 'published' dans Game 
 - view/route/method dans controller pour publier/dépublier un jeu
 - changement des resources pour n'envoyer que des jeux publiés et des villes avec au moins 1 jeu à Dexie
+- test publish
+- changement des resources question answer pour envoyer l'object plutot que l'id
+- affichage des images des questions réponses
+
 
 ### Prévu
+- leaflet offline , mobile atlas creator
 
 ### Problème
+- fatigue
 
 ## Vendredi
 ### Produit
