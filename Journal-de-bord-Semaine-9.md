@@ -39,6 +39,10 @@
 
 ## Jeudi
 ### Produit
+- déplacement du composant Navigation dans Routing.js plutôt que App.js
+- ajout du champ 'published' dans Game 
+- view/route/method dans controller pour publier/dépublier un jeu
+- changement des resources pour n'envoyer que des jeux publiés et des villes avec au moins 1 jeu à Dexie
 
 ### Prévu
 
