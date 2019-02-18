@@ -56,6 +56,7 @@
 
 ## Vendredi
 ### Produit
+- rapport de stage
 
 ### Prévu
 
