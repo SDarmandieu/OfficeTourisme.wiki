@@ -27,6 +27,8 @@
 - deploy ngrok / github pages pour le https
 - test de la pwa
 - régler les soucis de path , avec process.env.PUBLIC_URL
+- doc Redux
+- doc leaflet dexie pour les tiles offline
 ### Prévu
 
 ### Problème
