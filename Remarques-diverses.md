@@ -14,3 +14,11 @@ Appli (build) sur port 5000:
 npm run build
 serve -s build
 ```
+
+# Setup pour test en ligne
+```
+php artisan serve --host=192........ --port=8000
+./ngrok http 192...:8000 // dans le répertoire de ngrok
+npm run deploy // dans le répertoire de l'appli react
+```
+
