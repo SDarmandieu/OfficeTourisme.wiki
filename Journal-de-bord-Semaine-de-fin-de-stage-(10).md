@@ -30,6 +30,8 @@
 - doc Redux
 - doc leaflet dexie pour les tiles offline
 ### Prévu
+- leaflet dexie
+- rapport de stage / dossier pro
 
 ### Problème
 
