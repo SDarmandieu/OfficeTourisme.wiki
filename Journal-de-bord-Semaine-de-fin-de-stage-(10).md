@@ -37,7 +37,10 @@
 
 ## Vendredi
 ### Produit
+- tant pis pour le offline des tiles...
+- rapport
 
 ### Prévu
 
 ### Problème
+- chargeur oublié à l'office ...
